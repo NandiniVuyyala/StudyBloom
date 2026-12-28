@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>StudyBloom</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600&family=Quicksand:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#ffb6c1">
+
+</head>
+
+
+<body>
+
+    <!-- =====================================
+         MAIN CONTAINER
+    ====================================== -->
+
+    <div class="container">
+
+
+        <!-- =====================================
+             HEADER 🌸
+        ====================================== -->
+
+        <header>
+
+            <div class="logo-circle">
+                🌸
+            </div>
+
+            <h1>StudyBloom</h1>
+
+            <p class="tagline">
+                Bloom with every task 🌷
+            </p>
+
+            <div class="welcome-card">
+
+                <h3>
+                    🌤️ Good Evening, Nandu
+                </h3>
+
+                <p>
+                    Let's make today productive!
+                </p>
+
+            </div>
+
+        </header>
+
+
+        <!-- =====================================
+             QUOTE 🌼
+        ====================================== -->
+
+        <section class="quote">
+
+            <h3>
+                🌼 Quote of the Day
+            </h3>
+
+            <p>
+                "Small progress is still progress."
+            </p>
+
+        </section>
+
+
+        <!-- =====================================
+             ADD TASK ✏️
+        ====================================== -->
+
+        <section class="task-form">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="✏️ Enter your task"
+            >
+
+            <select id="priorityInput">
+
+                <option>
+                    🌸 Low Priority
+                </option>
+
+                <option>
+                    🌼 Medium Priority
+                </option>
+
+                <option>
+                    ❤️ High Priority
+                </option>
+
+            </select>
+
+            <input
+                type="date"
+                id="dateInput"
+            >
+
+            <button id="addTaskBtn">
+                🌷 Add Task
+            </button>
+
+        </section>
+
+
+        <!-- =====================================
+             TODAY'S PROGRESS 📊
+        ====================================== -->
+
+        <section class="progress">
+
+            <h2>
+                📊 Today's Progress
+            </h2>
+
+            <div class="stats">
+
+                <div class="card-box">
+
+                    <h3>
+                        Total
+                    </h3>
+
+                    <p id="totalTasks">
+                        0
+                    </p>
+
+                </div>
+
+
+                <div class="card-box">
+
+                    <h3>
+                        Completed
+                    </h3>
+
+                    <p id="completedTasks">
+                        0
+                    </p>
+
+                </div>
+
+
+                <div class="card-box">
+
+                    <h3>
+                        Pending
+                    </h3>
+
+                    <p id="pendingTasks">
+                        0
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Progress Bar -->
+
+            <div class="progress-bar">
+
+                <div class="progress-fill"></div>
+
+            </div>
+
+
+            <!-- Completion Message -->
+
+            <p
+                id="completionMessage"
+                class="completion-message"
+            ></p>
+
+        </section>
+
+
+        <!-- =====================================
+             TODAY'S TASKS 📚
+        ====================================== -->
+
+        <section class="task-list">
+
+            <h2>
+                📚 Today's Tasks
+            </h2>
+
+
+            <!-- Search -->
+
+            <input
+                type="text"
+                id="searchInput"
+                class="search-input"
+                placeholder="🔎 Wanna check your tasks..."
+            >
+
+
+            <!-- Priority Filter -->
+
+            <div class="priority-box">
+
+                <h3>
+                    🎀 Filter Your Tasks
+                </h3>
+
+                <p>
+                    Choose a priority to focus on 🌷
+                </p>
+
+                <select
+                    id="priorityFilter"
+                    class="priority-filter"
+                >
+
+                    <option value="all">
+                        🌸 All Priorities
+                    </option>
+
+                    <option value="🌸 Low Priority">
+                        🌸 Low Priority
+                    </option>
+
+                    <option value="🌼 Medium Priority">
+                        🌼 Medium Priority
+                    </option>
+
+                    <option value="❤️ High Priority">
+                        ❤️ High Priority
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Task Cards appear here -->
+
+            <div id="taskList"></div>
+            <button id="clearCompletedBtn" class="clear-completed-btn">
+    🧹 Clear Completed Tasks
+</button>
+
+        </section>
+
+
+        <!-- =====================================
+             FOOTER 💖
+        ====================================== -->
+
+        <footer>
+
+            <div class="footer-line"></div>
+
+            <h3>
+                🌸 StudyBloom
+            </h3>
+
+            <p>
+                Bloom every day 🌷
+            </p>
+
+            <small>
+                Crafted with 💖 by
+                <strong>Nandu</strong>
+            </small>
+
+        </footer>
+
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
